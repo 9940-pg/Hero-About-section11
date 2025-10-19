@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Company - Modern Software Solutions</title>
+    <!-- Google Fonts - Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="font-poppins">
+    <!-- Responsive Header / Navbar -->
+<header class="bg-blue-300 relative z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center py-6">
+            <!-- Logo -->
+            <a href="#" class="text-2xl font-bold text-white">SAAS CO</a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#features" class="text-white hover:text-blue-500 transition-colors">Features</a>
+                <a href="#pricing" class="text-white hover:text-blue-500 transition-colors">Pricing</a>
+                <a href="#testimonials" class="text-white hover:text-blue-500 transition-colors">Testimonials</a>
+                <a href="#contact" class="text-white hover:text-blue-500 transition-colors">Contact</a>
+             <a href="#signup"
+   class="ml-4 px-4 py-2 bg-transparent border-2 border-blue-900 text-blue-900 font-medium rounded-md hover:bg-blue-900 hover:text-white transition-colors duration-300">
+   Sign in
+</a>
+
+            </nav>
+
+            <!-- Mobile Hamburger -->
+            <div class="md:hidden flex items-center">
+                <button id="mobileMenuBtn" class="flex flex-col justify-center items-center w-10 h-10 gap-1 focus:outline-none">
+                    <span class="block w-6 h-[2px] bg-white transition-all"></span>
+                    <span class="block w-6 h-[2px] bg-white transition-all"></span>
+                    <span class="block w-6 h-[2px] bg-white transition-all"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-indigo-900/95 flex flex-col items-center space-y-4 py-6">
+        <a href="#features" class="text-white hover:text-blue-300 transition-colors">Features</a>
+        <a href="#pricing" class="text-white hover:text-blue-300 transition-colors">Pricing</a>
+        <a href="#testimonials" class="text-white hover:text-blue-300 transition-colors">Testimonials</a>
+        <a href="#contact" class="text-white hover:text-blue-300 transition-colors">Contact</a>
+        <a href="#signup" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 rounded-md text-white font-medium transition-colors">
+            Get Started
+        </a>
+    </div>
+
+    <script>
+        const mobileBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+    <script>
+document.addEventListener("DOMContentLoaded", () => {
+  const faders = document.querySelectorAll(".fade-in-section");
+
+  const appearOptions = {
+    threshold: 0.2
+  };
+
+  const appearOnScroll = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    });
+  }, appearOptions);
+
+  faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+  });
+});
+</script>
+
+</header>
+<style>
+.fade-in-section {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.fade-in-section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+
+
+<!-- Claude -->
+    <div class="fade-in-section relative bg-gradient-to-br from-indigo-900 via-blue-800 to-purple-900 overflow-hidden">
+        <!-- Background SVG Elements -->
+        <div class="absolute inset-0 opacity-20">
+            <svg width="100%" height="100%" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="400" cy="400" r="200" fill="none" stroke="white" stroke-width="2" />
+                <circle cx="550" cy="150" r="100" fill="none" stroke="white" stroke-width="2" />
+                <circle cx="200" cy="600" r="80" fill="none" stroke="white" stroke-width="2" />
+                <path d="M0,400 Q200,200 400,400 T800,400" fill="none" stroke="white" stroke-width="3" />
+                <path d="M0,500 Q200,300 400,500 T800,500" fill="none" stroke="white" stroke-width="3" />
+            </svg>
+        </div>
+
+        <!-- Main Content Container -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 relative z-10">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-12">
+
+                <!-- Text Content -->
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight">
+                        Streamline Your <span
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-purple-300">Workflow</span>
+                    </h1>
+                    <p class="mt-6 text-xl text-blue-100 max-w-2xl">
+                        Our platform helps teams collaborate seamlessly, automate tasks, and deliver exceptional results
+                        faster than ever before.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="mt-10 flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+                        <a href="#demo"
+                            class="px-8 py-3 bg-white text-indigo-900 font-medium rounded-lg shadow-lg hover:bg-blue-50 transition duration-300 focus:outline-none focus:ring-2 focus:ring-blue-300 focus:ring-offset-2 focus:ring-offset-indigo-900"
+                            aria-label="Get started with our platform">
+                            Get Started
+                        </a>
+                        <a href="#learn-more"
+                            class="px-8 py-3 border-2 border-blue-300 text-blue-100 font-medium rounded-lg hover:bg-indigo-800/30 transition duration-300 focus:outline-none focus:ring-2 focus:ring-blue-300 focus:ring-offset-2 focus:ring-offset-indigo-900"
+                            aria-label="Learn more about our features">
+                            Learn More
+                        </a>
+                    </div>
+
+                    <!-- Testimonial/Social Proof -->
+                    <div class="mt-12 flex items-center justify-center md:justify-start">
+                        <div class="flex -space-x-2">
+                            <img class="w-10 h-10 rounded-full border-2 border-indigo-800"
+                                src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                                alt="User avatar" />
+                            <img class="w-10 h-10 rounded-full border-2 border-indigo-800"
+                                src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                                alt="User avatar" />
+                            <img class="w-10 h-10 rounded-full border-2 border-indigo-800"
+                                src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                                alt="User avatar" />
+                        </div>
+                        <p class="ml-4 text-sm text-blue-200">Trusted by <span class="font-semibold">2,000+</span> teams
+                            worldwide</p>
+                    </div>
+                </div>
+
+                <!-- Hero SVG Illustration -->
+                <div class="md:w-1/2 flex justify-center">
+                    <svg class="w-full max-w-lg" viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Dashboard Frame -->
+                        <rect x="50" y="50" width="400" height="300" rx="15" fill="#1E293B" />
+                        <rect x="65" y="65" width="370" height="270" rx="10" fill="#0F172A" />
+
+                        <!-- Header -->
+                        <rect x="85" y="85" width="330" height="40" rx="6" fill="#334155" />
+                        <circle cx="105" cy="105" r="8" fill="#EF4444" />
+                        <circle cx="130" cy="105" r="8" fill="#F59E0B" />
+                        <circle cx="155" cy="105" r="8" fill="#10B981" />
+
+                        <!-- Sidebar -->
+                        <rect x="85" y="135" width="80" height="180" rx="6" fill="#334155" />
+
+                        <!-- Sidebar Items -->
+                        <rect x="95" y="155" width="60" height="10" rx="3" fill="#94A3B8" />
+                        <rect x="95" y="185" width="60" height="10" rx="3" fill="#64748B" />
+                        <rect x="95" y="215" width="60" height="10" rx="3" fill="#64748B" />
+                        <rect x="95" y="245" width="60" height="10" rx="3" fill="#64748B" />
+                        <rect x="95" y="275" width="60" height="10" rx="3" fill="#64748B" />
+
+                        <!-- Main Content Area -->
+                        <rect x="175" y="135" width="240" height="80" rx="6" fill="#2563EB" opacity="0.8" />
+
+                        <!-- Charts/Graphs -->
+                        <rect x="175" y="225" width="115" height="90" rx="6" fill="#8B5CF6" opacity="0.8" />
+                        <rect x="300" y="225" width="115" height="90" rx="6" fill="#06B6D4" opacity="0.8" />
+
+                        <!-- Abstract Elements -->
+                        <circle cx="235" cy="175" r="25" fill="white" opacity="0.2" />
+                        <circle cx="355" cy="175" r="25" fill="white" opacity="0.2" />
+
+                        <!-- Data Points -->
+                        <path d="M185,265 L205,245 L225,255 L245,235 L265,260" stroke="white" stroke-width="2"
+                            fill="none" />
+                        <path d="M310,265 L330,235 L350,285 L370,255 L390,275" stroke="white" stroke-width="2"
+                            fill="none" />
+
+                        <!-- Glare Effect -->
+                        <path d="M85,85 L415,85 L415,115 C320,140 180,140 85,115 Z" fill="white" opacity="0.05" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Wave Divider -->
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" fill="#ffffff" preserveAspectRatio="none">
+                <path
+                    d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z">
+                </path>
+            </svg>
+        </div>
+    </div>
+
+     <!-- Another design -->
+    <div class="bg-white overflow-hidden fade-in-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+
+                <!-- Text Content -->
+                <div class="md:w-1/2 space-y-6">
+                    <h1 class="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">
+                        Unlock Your Earning Potential: Join the Home Services Revolution!
+                    </h1>
+
+                    <p class="text-lg text-gray-600">
+                        Transform your handyman or professional career with our thriving platform – earn 3X more, enjoy
+                        flexible schedules and connect with reliable clients!
+                    </p>
+
+                   
+                </div>
+
+            <!-- Image Section -->
+<div class="md:w-1/2 relative pt-60 pb-32 md:pt-40 md:pb-0 fade-in-section">
+    <div class="relative flex justify-center items-center">
+        <!-- Green Circle Background -->
+        <div class="absolute w-48 h-48 sm:w-56 sm:h-56 md:w-80 md:h-80 bg-green-400 rounded-full"></div>
+
+        <!-- Worker Image (Top Left) -->
+        <div class="absolute w-40 h-48 sm:w-48 sm:h-56 md:w-64 md:h-72 overflow-hidden rounded-2xl z-10 top-4 md:top-0 left-0 md:left-0">
+            <img src="https://images.pexels.com/photos/1249611/pexels-photo-1249611.jpeg"
+                alt="Carpenter working on wood" class="w-full h-full object-cover" />
+        </div>
+
+        <!-- Worker Image (Bottom Right) -->
+        <div class="absolute w-40 h-48 sm:w-48 sm:h-56 md:w-64 md:h-72 overflow-hidden rounded-2xl z-10 bottom-4 md:bottom-0 right-0 md:right-0">
+            <img src="https://images.pexels.com/photos/8961678/pexels-photo-8961678.jpeg"
+                alt="Handyman giving thumbs up" class="w-full h-full object-cover" />
+        </div>
+    </div>
+</div>
+
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
