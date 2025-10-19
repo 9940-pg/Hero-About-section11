@@ -1,6 +1,6 @@
 # SaaS Company Landing Page
 
-view live : [hero-about-sectionn11.netlify.app]
+view live : [(https://9940-pg.github.io/Hero-About-section11/)]
 
 A modern, responsive SaaS landing page built with **Tailwind CSS** and vanilla **HTML/JS**. Features include a hero section with animations, responsive header, multiple content sections, and smooth scroll effects. Designed to showcase services, features, and testimonials effectively.
 
